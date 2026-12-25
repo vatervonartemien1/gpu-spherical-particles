@@ -1,5 +1,4 @@
 import { normalizePath } from 'vite'
-import basicSsl from '@vitejs/plugin-basic-ssl'
 
 export default {
     root: 'src/', // Sources files (typically where index.html is)
@@ -28,7 +27,6 @@ export default {
                         server.ws.send({ type: 'full-reload' })
                 })
             }
-        },
-        basicSsl()
+        }
     ]
 }
